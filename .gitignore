@@ -1,0 +1,19 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Downloaded footage (several GB; fetch it with src/download_clips.sh and src/download_more.sh)
+data/raw/
+
+# Everything the pipeline produces: features, plans, frames and rendered films.
+# Frames from the footage show unblurred faces, so they stay out of the repository.
+outputs/*
+!outputs/figures/
+outputs/figures/*
+!outputs/figures/pipeline.png
+!outputs/figures/music_and_changes.png
+
+# The proposal PDF embeds frames from the footage. PROPOSAL.md has the text.
+proposal.pdf
